@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.51.3"
+  version: "0.51.4"
 
 package:
   name: ast-grep
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/ast-grep/ast-grep/archive/refs/tags/${{ version }}.tar.gz
-  sha256: 2a40a15fe439f24e24a88d2dd0bd3433a47bbd5032d43f6a4aa2522e397e8def
+  sha256: b6a87a22016482fdb4e5850c06235c48bb30d16c21ff13947b867a800820396d
 
 build:
   number: 0
